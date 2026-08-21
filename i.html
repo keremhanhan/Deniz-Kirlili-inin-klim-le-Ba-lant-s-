@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>İletişim | Kerem HANHAN</title>
+<link href="style.css" rel="stylesheet" />
+    <link href="base.css" rel="stylesheet" />
+
+     <script src="script.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <center>
+            <h1>İletişim</h1>
+        </center>
+    </header>
+
+    <nav>
+        <center>
+
+            <a href="index.html">
+                <button style="width: 100px; height: 30px;">
+                    <b>Anasayfa</b>
+                </button>
+            </a>
+
+            <a href="denizkirliligi.html">
+                <button style="width: 200px; height: 30px;">
+                    <b>Deniz Kirliliği</b>
+                </button>
+            </a>
+
+            <a href="dke.html">
+                <button style="width: 200px; height: 30px;">
+                    <b>Deniz Kirliliğinin Etkileri</b>
+                </button>
+            </a>
+
+            <a href="dkib.html">
+                <button style="width: 300px; height: 30px;">
+                    <b>Deniz Kirliliğinin İklim İle Bağlantısı</b>
+                </button>
+            </a>
+
+            <a href="ago.html">
+                <button style="width: 200px; height: 30px;">
+                    <b>Alınması Gereken Önlemler</b>
+                </button>
+            </a>
+
+            <a href="dkmyt.html">
+                <button style="width: 350px; height: 30px;">
+                    <b>Deniz Kirliliği Mücadelesinde Yeni Teknolojiler</b>
+                </button>
+            </a>
+
+            <a href="kte.html">
+                <button style="width: 200px; height: 30px;">
+                    <b>Kendini Test Et</b>
+                </button>
+            </a>
+
+            <a href="i.html">
+                <button style="width: 100px; height: 30px;">
+                    <b>İletişim</b>
+                </button>
+            </a>
+
+        </center>
+    </nav>
+
+
+    <!-- SICAKLIK VE SAAT -->
+
+    <div class="info-panel">
+
+        <div class="info-item">
+
+            <span class="info-icon">🌡️</span>
+
+            <div>
+                <small>Sıcaklık</small>
+                <strong id="sicaklik">Yükleniyor...</strong>
+            </div>
+
+        </div>
+
+        <div class="info-divider"></div>
+
+        <div class="info-item clock">
+
+            <div>
+                <small>Saat</small>
+                <strong id="saat">--:--:--</strong>
+            </div>
+
+            <span class="info-icon">🕒</span>
+
+        </div>
+
+    </div>
+
+
+   <!-- İLETİŞİM FORMU -->
+
+<main class="contact-container">
+
+    <section class="contact-card">
+
+        <div class="contact-heading">
+
+            <span class="contact-icon">💬</span>
+
+            <div>
+                <h2>Bizimle İletişime Geç</h2>
+
+                <p>
+                    Proje hakkında görüşlerini, önerilerini
+                    veya sorularını bize gönderebilirsin.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- FORM -->
+
+        
+<form action="./iletisim.php" method="POST" class="contact-form">
+
+    <div class="form-group">
+        <label for="adsoyad">Ad Soyad</label>
+
+        <input
+            type="text"
+            id="adsoyad"
+            name="adsoyad"
+            placeholder="Adınızı ve soyadınızı girin"
+            maxlength="100"
+            required
+        >
+    </div>
+
+
+    <div class="form-group">
+        <label for="email">E-posta</label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ornek@email.com"
+            maxlength="150"
+            required
+        >
+    </div>
+
+
+    <div class="form-group">
+        <label for="konu">Konu</label>
+
+        <input
+            type="text"
+            id="konu"
+            name="konu"
+            placeholder="Mesajınızın konusu"
+            maxlength="150"
+            required
+        >
+    </div>
+
+
+    <div class="form-group">
+        <label for="mesaj">Mesaj</label>
+
+        <textarea
+            id="mesaj"
+            name="mesaj"
+            rows="7"
+            maxlength="2000"
+            placeholder="Mesajınızı buraya yazın..."
+            required
+        ></textarea>
+    </div>
+
+
+    <button
+        type="submit"
+        class="contact-submit"
+    >
+        📤 Mesajı Gönder
+    </button>
+
+</form>
+
+        
+
+    </section>
+
+</main>
+
+    </main>
+<body><center><p>keremhanhann@gmail.com <br> +90 (537) 977 6432 </p></br></center></body>
+
+    <footer>
+
+        <center>
+
+            <p>
+                &copy;
+                <span class="current-year"></span>
+                Kerem HANHAN, Tüm hakları saklıdır.
+            </p>
+
+        </center>
+
+    </footer>
+
+</body>
+</html>

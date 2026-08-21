@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Deniz kirliliği hakkında 14 soruluk bilgi yarışması">
+    <title>Deniz Kirliliği | Bilgi Yarışması</title>
+    <link rel="stylesheet" href="quiz.css">
+    <script src="quiz.js" defer></script>
+    <link href="style.css" rel="stylesheet" />
+    <link href="base.css" rel="stylesheet" />
+
+     <script src="script.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <span class="eyebrow">🌊 KEREM HANHAN • ÇEVRE PROJESİ</span>
+            <h1>Deniz Kirliliği Bilgi Yarışması</h1>
+            <p>Bilgini test et, sonuçlarını gör ve denizleri daha iyi tanı.</p>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Ana menü">
+        <a href="index.html">Anasayfa</a>
+        <a href="denizkirliligi.html">Deniz Kirliliği</a>
+        <a href="dke.html">Deniz Kirliliğinin Etkileri</a>
+        <a href="dkib.html">İklim ile Bağlantısı</a>
+        <a href="ago.html">Alınması Gereken Önlemler</a>
+        <a href="dkmyt.html">Yeni Teknolojiler</a>
+        <a href="kte.html" class="active">Kendini Test Et</a>
+        <a href="i.html">İletişim</a>
+    </nav>
+
+    <main class="quiz-container">
+        <section class="intro-card">
+            <div>
+                <span class="tag">14 SORU</span>
+                <h2>Hazır mısın?</h2>
+                <p>
+                    Her soruda yalnızca bir seçenek işaretle. Cevaplarını
+                    kontrol ettiğinde doğru ve yanlışlarını görebilirsin.
+                </p>
+            </div>
+            <div class="score-preview" aria-hidden="true">
+                <span>🌍</span>
+                <strong>Denizleri koru.</strong>
+                <small>Bilgiyle başlar.</small>
+            </div>
+        </section>
+
+        <div class="progress-area">
+            <div class="progress-info">
+                <span>İlerleme</span>
+                <strong id="progressText">0 / 14 cevaplandı</strong>
+            </div>
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+        </div>
+
+        <form id="quizForm">
+
+            <section class="question-card">
+                <span class="question-number">01</span>
+                <h2>Aşağıdakilerden hangisi deniz kirliliğinin nedenlerinden değildir?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru1" value="A"><span>A) Plastik Atıklar</span></label>
+                    <label><input type="radio" name="soru1" value="B"><span>B) Endüstriyel Atıklar</span></label>
+                    <label><input type="radio" name="soru1" value="C"><span>C) Evsel ve Kanalizasyon</span></label>
+                    <label><input type="radio" name="soru1" value="D"><span>D) Elektrik Kullanmak</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">02</span>
+                <h2>Aşağıdakilerden hangisi deniz kirliliğinin nedenlerinden değildir?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru2" value="A"><span>A) Plastik Atıklar</span></label>
+                    <label><input type="radio" name="soru2" value="B"><span>B) Endüstriyel Atıklar</span></label>
+                    <label><input type="radio" name="soru2" value="C"><span>C) Evsel ve Kanalizasyon</span></label>
+                    <label><input type="radio" name="soru2" value="D"><span>D) Elektrik Kullanmak</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">03</span>
+                <h2>“... : Kirli sulardaki ağır metaller ve kimyasallar balıkların etinde birikir. Bu balıkları yiyen insanlar da zehirlenir.” Boş bırakılan yere hangisi gelmelidir?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru3" value="A"><span>A) Zehirli birikim</span></label>
+                    <label><input type="radio" name="soru3" value="B"><span>B) Oksijen Azalması</span></label>
+                    <label><input type="radio" name="soru3" value="C"><span>C) Besin Zinciri Kırılması</span></label>
+                    <label><input type="radio" name="soru3" value="D"><span>D) Hastalık Riski</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">04</span>
+                <h2>“... : Balık miktarının azalması balıkçıları bitirir. Kötü koku ve pis görüntüler turizmi olumsuz etkiler.” Cümlesi aşağıdakilerden hangisini açıklar?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru4" value="A"><span>A) Besin zinciri kırılması</span></label>
+                    <label><input type="radio" name="soru4" value="B"><span>B) Oksijen azalması</span></label>
+                    <label><input type="radio" name="soru4" value="C"><span>C) Zehirli birikim</span></label>
+                    <label><input type="radio" name="soru4" value="D"><span>D) Ekonomik kayıp</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">05</span>
+                <h2>Aşağıdakilerden hangisi deniz kirliliğinin iklim ile bağlantısında yer almaz?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru5" value="A"><span>A) Canlı dengesi bozulması</span></label>
+                    <label><input type="radio" name="soru5" value="B"><span>B) Güneşle bozulma</span></label>
+                    <label><input type="radio" name="soru5" value="C"><span>C) Deniz suyunun seviyesinin artması</span></label>
+                    <label><input type="radio" name="soru5" value="D"><span>D) Karbon yutaklarının zayıflaması</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">06</span>
+                <h2>“... Kirli ve ekosistemi bozulmuş denizler, atmosferdeki fazla karbonu yeterince ememez ve küresel ısınma hızlanır.” Açıklaması aşağıdakilerden hangisiyle ilişkilidir?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru6" value="A"><span>A) Güneşle bozulma</span></label>
+                    <label><input type="radio" name="soru6" value="B"><span>B) Isı tutulumunun artması</span></label>
+                    <label><input type="radio" name="soru6" value="C"><span>C) Döngüsel zarar</span></label>
+                    <label><input type="radio" name="soru6" value="D"><span>D) Canlı dengesinin bozulması</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">07</span>
+                <h2>Aşağıdakilerden hangisi yanlıştır?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru7" value="A"><span>A) Deniz yüzeyini kaplayan plastik atıklar güneş ışığıyla parçalandıkça metan ve etilen gibi güçlü sera gazları salar.</span></label>
+                    <label><input type="radio" name="soru7" value="B"><span>B) Atmosferdeki aşırı karbondioksit denizlere karışarak suyu daha asitli hale getirir.</span></label>
+                    <label><input type="radio" name="soru7" value="C"><span>C) Artan sıcaklıklar ve kirlilik mercanların ve balıkların ölmesine, dolayısıyla denizlerin iklim düzenleme görevini tamamen yitirmesine neden olmaz.</span></label>
+                    <label><input type="radio" name="soru7" value="D"><span>D) İklim değişikliği deniz suyunu ısıttıkça atıkların çözünme hızı ve dolayısıyla atmosfere salınan zararlı gaz miktarı da artar.</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">08</span>
+                <h2>Aşağıdakilerden hangisi deniz kirliliğini önlemek için alınması gereken önlemler arasında yer almaz?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru8" value="A"><span>A) Atık su arıtımı</span></label>
+                    <label><input type="radio" name="soru8" value="B"><span>B) Plastik kullanımı</span></label>
+                    <label><input type="radio" name="soru8" value="C"><span>C) Gemi denetimi</span></label>
+                    <label><input type="radio" name="soru8" value="D"><span>D) Mavi karbon alanlar</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">09</span>
+                <h2>Aşağıdakilerden hangisi mavi karbon alanlarını tanımlar?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru9" value="A"><span>A) Deniz çayırları ve mangrovlar</span></label>
+                    <label><input type="radio" name="soru9" value="B"><span>B) Tek kullanımlık plastikler</span></label>
+                    <label><input type="radio" name="soru9" value="C"><span>C) Atık yağlar</span></label>
+                    <label><input type="radio" name="soru9" value="D"><span>D) Sanayi atıkları</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">10</span>
+                <h2>Aşağıdakilerden hangisi deniz kirliliği ile mücadelede doğa temelli çözümler arasında yer almaz?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru10" value="A"><span>A) İstiridye ve midye resifleri</span></label>
+                    <label><input type="radio" name="soru10" value="B"><span>B) Yapay sulak alanlar</span></label>
+                    <label><input type="radio" name="soru10" value="C"><span>C) Tuz bataklıkları</span></label>
+                    <label><input type="radio" name="soru10" value="D"><span>D) Betonarme binalar</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">11</span>
+                <h2>Deniz kirliliğinin önlenmesinde karbon depolayan, kirleticileri filtreleyen ve kıyı erozyonunu azaltan doğa temelli çözüm aşağıdakilerden hangisidir?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru11" value="A"><span>A) Mangrov ormanları</span></label>
+                    <label><input type="radio" name="soru11" value="B"><span>B) Tuz bataklıkları</span></label>
+                    <label><input type="radio" name="soru11" value="C"><span>C) İstiridye ve midye resifleri</span></label>
+                    <label><input type="radio" name="soru11" value="D"><span>D) Buğday tarlası</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">12</span>
+                <h2>“... Beton kıyı yapıları yerine doğal bitkiler ve resiflerle kıyıyı korur. Erozyonu azaltırken ekosistemi de destekler.” Tanımı aşağıdakilerden hangisidir?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru12" value="A"><span>A) Gemi denetimi</span></label>
+                    <label><input type="radio" name="soru12" value="B"><span>B) Tuz bataklıkları</span></label>
+                    <label><input type="radio" name="soru12" value="C"><span>C) Canlı kıyılar</span></label>
+                    <label><input type="radio" name="soru12" value="D"><span>D) Midye resifleri</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">13</span>
+                <h2>Aşağıdakilerden hangisi Deniz Kirliliği ile Mücadelede Yeni Teknolojiler arasında yer almaz?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru13" value="A"><span>A) Yapay zekâ destekli okyanus temizleme</span></label>
+                    <label><input type="radio" name="soru13" value="B"><span>B) Deniz tabanı robotları</span></label>
+                    <label><input type="radio" name="soru13" value="C"><span>C) Eğitimin artırılması</span></label>
+                    <label><input type="radio" name="soru13" value="D"><span>D) Denizanası robotlar</span></label>
+                </div>
+            </section>
+
+            <section class="question-card">
+                <span class="question-number">14</span>
+                <h2>Deniz kirliliği ile mücadelede teknoloji kullanımı ile ilgili olarak aşağıdakilerden hangisi yanlıştır?</h2>
+                <div class="options">
+                    <label><input type="radio" name="soru14" value="A"><span>A) Yapay Zekâ Destekli Okyanus Temizleme: Otomatik yüzey temizleme robotları, büyük plastik atıkları algılayarak denizlerden topluyor.</span></label>
+                    <label><input type="radio" name="soru14" value="B"><span>B) Otonom Yüzey Temizleyicileri: Uzaktan kumandalı veya tam otonom tekneler (örneğin WasteShark), limanlarda ve koylarda plastik çöpleri ve petrol atıklarını topluyor.</span></label>
+                    <label><input type="radio" name="soru14" value="C"><span>C) Deniz Tabanı Robotları: Yapay zekâ kullanan robotik sistemler (örn. SeaClear projeleri), deniz dibindeki çöpleri ve ağları zarar vermeden tespit edip topluyor.</span></label>
+                    <label><input type="radio" name="soru14" value="D"><span>D) Deniz Temizleyen Wi-Fi: Wi-Fi sinyalleri denize gönderilerek plastik atıkların internete bağlanması sağlanır. Bağlanan plastikler otomatik olarak çöp kutusuna ışınlanır.</span></label>
+                </div>
+            </section>
+
+            <div class="quiz-actions">
+                <button type="button" id="checkAll" class="primary-btn">✓ Sonucu Hesapla</button>
+                <button type="button" id="resetQuiz" class="secondary-btn">↻ Yeniden Başlat</button>
+            </div>
+        </form>
+
+        <section id="resultCard" class="result-card hidden" aria-live="polite">
+            <div id="resultIcon" class="result-icon">🏆</div>
+            <h2 id="resultTitle">Sonucun</h2>
+            <div class="score" id="score">0 / 14</div>
+            <p id="resultMessage"></p>
+            <div class="result-bar">
+                <div id="resultBar"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Kerem HANHAN • Tüm hakları saklıdır.</p>
+        <small>Deniz Kirliliği ve Çevre Bilinci Projesi</small>
+    </footer>
+</body>
+</html>

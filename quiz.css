@@ -1,0 +1,520 @@
+/* ================================
+   TEMEL AYARLAR
+================================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    color: #17324d;
+    background:
+        radial-gradient(circle at 10% 0%, rgba(56, 189, 248, .20), transparent 30%),
+        linear-gradient(180deg, #e9f9ff 0%, #f7fcff 55%, #e5f7fb 100%);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+
+/* ================================
+   ÜST BÖLÜM
+================================ */
+
+.site-header {
+    padding: 58px 20px 52px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(135deg, #064e6f, #087ea4 55%, #0891b2);
+    box-shadow: 0 8px 30px rgba(3, 70, 100, .22);
+}
+
+.header-content {
+    width: min(1000px, 92%);
+    margin: auto;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    opacity: .85;
+}
+
+.site-header h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+.site-header p {
+    font-size: 17px;
+    opacity: .9;
+}
+
+
+/* ================================
+   NAVİGASYON
+================================ */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    padding: 12px;
+    background: rgba(255, 255, 255, .94);
+    border-bottom: 1px solid #cbeaf5;
+    box-shadow: 0 5px 18px rgba(0, 70, 100, .10);
+    backdrop-filter: blur(12px);
+}
+
+.navbar a {
+    padding: 9px 13px;
+    border-radius: 9px;
+    color: #075985;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .2s ease;
+}
+
+.navbar a:hover {
+    background: #e0f7ff;
+    transform: translateY(-1px);
+}
+
+.navbar a.active {
+    color: white;
+    background: #0284c7;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, .25);
+}
+
+
+/* ================================
+   ANA ALAN
+================================ */
+
+.quiz-container {
+    width: min(1050px, 92%);
+    margin: 42px auto 60px;
+}
+
+
+/* ================================
+   GİRİŞ KARTI
+================================ */
+
+.intro-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 35px;
+    margin-bottom: 24px;
+    border: 1px solid #b9e7f5;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, .9);
+    box-shadow: 0 10px 30px rgba(0, 80, 110, .10);
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: #0e7490;
+    background: #cffafe;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.intro-card h2 {
+    margin: 8px 0;
+    color: #075985;
+    font-size: 30px;
+}
+
+.score-preview {
+    min-width: 180px;
+    padding: 22px;
+    text-align: center;
+    border-radius: 16px;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+}
+
+.score-preview span {
+    display: block;
+    font-size: 38px;
+}
+
+.score-preview strong,
+.score-preview small {
+    display: block;
+}
+
+.score-preview strong {
+    color: #075985;
+}
+
+
+/* ================================
+   İLERLEME
+================================ */
+
+.progress-area {
+    margin-bottom: 24px;
+    padding: 17px 20px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, .9);
+    border: 1px solid #d5eef7;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.progress-info strong {
+    color: #0369a1;
+}
+
+.progress-track {
+    height: 10px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #dff4fa;
+}
+
+.progress-bar {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #0891b2, #0284c7);
+    transition: width .25s ease;
+}
+
+
+/* ================================
+   SORULAR
+================================ */
+
+.question-card {
+    position: relative;
+    margin-bottom: 20px;
+    padding: 30px 32px;
+    border: 1px solid #d2ebf4;
+    border-radius: 17px;
+    background: rgba(255, 255, 255, .94);
+    box-shadow: 0 6px 22px rgba(0, 70, 100, .08);
+    transition: .25s ease;
+}
+
+.question-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 28px rgba(0, 70, 100, .12);
+}
+
+.question-card h2 {
+    padding-right: 45px;
+    margin-bottom: 20px;
+    color: #17324d;
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+.question-number {
+    position: absolute;
+    top: 24px;
+    right: 27px;
+    color: #0284c7;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+
+/* ================================
+   SEÇENEKLER
+================================ */
+
+.options {
+    display: grid;
+    gap: 10px;
+}
+
+.options label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+    border: 1px solid #d9edf4;
+    border-radius: 11px;
+    background: #f8fdff;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.options label:hover {
+    border-color: #7dd3fc;
+    background: #effaff;
+    transform: translateX(3px);
+}
+
+.options input {
+    margin-top: 5px;
+    accent-color: #0284c7;
+    transform: scale(1.15);
+}
+
+.options input:checked + span {
+    color: #075985;
+    font-weight: 700;
+}
+
+
+/* ================================
+   DOĞRU / YANLIŞ
+================================ */
+
+.question-card.correct {
+    border-color: #34d399;
+    background: #f0fdf4;
+}
+
+.question-card.wrong {
+    border-color: #fb7185;
+    background: #fff1f2;
+}
+
+
+/* ================================
+   BUTONLAR
+================================ */
+
+.quiz-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.quiz-actions button {
+    border: 0;
+    border-radius: 11px;
+    padding: 14px 23px;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.primary-btn {
+    color: white;
+    background: #0284c7;
+    box-shadow: 0 6px 16px rgba(2, 132, 199, .25);
+}
+
+.primary-btn:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    color: #075985;
+    background: white;
+    border: 1px solid #b9dfea !important;
+}
+
+.secondary-btn:hover {
+    background: #effaff;
+}
+
+
+/* ================================
+   SONUÇ
+================================ */
+
+.result-card {
+    margin-top: 35px;
+    padding: 38px;
+    text-align: center;
+    border-radius: 20px;
+    border: 2px solid #67e8f9;
+    background: linear-gradient(135deg, #ecfeff, #e0f2fe);
+    box-shadow: 0 10px 30px rgba(0, 90, 120, .12);
+}
+
+.hidden {
+    display: none;
+}
+
+.result-icon {
+    font-size: 48px;
+}
+
+.result-card h2 {
+    margin: 5px 0;
+    color: #075985;
+}
+
+.score {
+    margin: 5px 0 10px;
+    color: #0284c7;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+.result-bar {
+    width: min(500px, 100%);
+    height: 12px;
+    margin: 20px auto 0;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #cfeef6;
+}
+
+.result-bar div {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #0891b2, #0284c7);
+    transition: width .7s ease;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    padding: 28px 20px;
+    text-align: center;
+    color: white;
+    background: #075985;
+    border-top: 4px solid #38bdf8;
+}
+
+footer p {
+    font-weight: 700;
+}
+
+footer small {
+    opacity: .75;
+}
+
+
+/* ================================
+   MOBİL
+================================ */
+
+@media (max-width: 800px) {
+    .navbar {
+        position: static;
+    }
+
+    .navbar a {
+        width: calc(50% - 7px);
+        text-align: center;
+    }
+
+    .intro-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 27px;
+    }
+
+    .score-preview {
+        width: 100%;
+    }
+
+    .question-card {
+        padding: 25px 20px;
+    }
+
+    .question-card h2 {
+        padding-right: 30px;
+        font-size: 17px;
+    }
+
+    .quiz-actions {
+        flex-direction: column;
+    }
+
+    .quiz-actions button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-header {
+        padding: 40px 15px;
+    }
+
+    .site-header h1 {
+        font-size: 28px;
+    }
+
+    .quiz-container {
+        width: 94%;
+        margin-top: 25px;
+    }
+
+    .navbar a {
+        width: 100%;
+    }
+
+    .question-card {
+        padding: 22px 16px;
+    }
+
+    .question-number {
+        top: 18px;
+        right: 17px;
+    }
+
+    .options label {
+        padding: 12px;
+    }
+}
+
+
+/* ================================
+   SCROLLBAR / SEÇİM
+================================ */
+
+::selection {
+    color: white;
+    background: #0891b2;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #e0f2fe;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: #0284c7;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #075985;
+}
